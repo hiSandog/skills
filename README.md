@@ -92,3 +92,39 @@ The markdown content below contains the instructions, examples, and guidelines t
 Skills are a great way to teach Claude how to get better at using specific pieces of software. As we see awesome example skills from partners, we may highlight some of them here:
 
 - **Notion** - [Notion Skills for Claude](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0)
+
+# 中文说明
+
+本仓库包含 Anthropic 为 Claude 实现的 Skills 示例。Skills 是包含指令、脚本和资源的文件夹，Claude 可以动态加载这些内容来提高特定任务的表现。
+
+## 快速开始
+
+```bash
+# 在 Claude Code 中安装 skills 插件
+/plugin marketplace add anthropic/skills
+
+# 或直接安装
+/plugin install document-skills@anthropic-agent-skills
+/plugin install example-skills@anthropic-agent-skills
+```
+
+## 创建自定义 Skill
+
+创建一个包含 `SKILL.md` 文件的文件夹即可：
+
+```markdown
+---
+name: my-skill-name
+description: 清晰描述这个 skill 的用途和使用场景
+---
+
+# My Skill Name
+
+[在这里添加 Claude 会遵循的指令]
+
+## 示例
+- 示例用法 1
+- 示例用法 2
+```
+
+更多信息请访问 [agentskills.io](http://agentskills.io)
